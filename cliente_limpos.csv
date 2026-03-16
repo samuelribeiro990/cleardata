@@ -1,0 +1,5 @@
+nome,idade,cidade,email,vendas,email_ok
+João Silva,25.0,SP,joao@email.com,450,True
+Maria Souza,19.4,RJ,maria@email.com,320,True
+Pedro Lima,30.0,Desconhecida,sem_email,510,False
+Sem nome,22.0,MG,ana@email.com,290,True

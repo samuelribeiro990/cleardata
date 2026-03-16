@@ -1,0 +1,7 @@
+nome,idade,cidade,email,vendas
+João Silva,25,SP,joao@email.com,450
+Maria Souza,,RJ,maria@email.com,320
+Pedro Lima,30,,, 510
+,22,MG,ana@email.com,290
+João Silva,25,SP,joao@email.com,450
+Carlos MG,-5,BA,nao_e_email,-200
